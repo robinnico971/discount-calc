@@ -18,7 +18,9 @@
   }
   * { box-sizing: border-box; }
   html, body { margin: 0; background: var(--bg); color: var(--ink);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    font-family: "Segoe UI Variable Text", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-variant-numeric: tabular-nums; -webkit-font-smoothing: antialiased; }
+  button, input { font-family: inherit; font-variant-numeric: tabular-nums; }
   .wrap { max-width: 480px; margin: 0 auto; }
 
   /* ---------- sticky results ---------- */
@@ -26,12 +28,12 @@
     padding: 10px 12px 12px; box-shadow: 0 2px 8px rgba(0,0,0,.18); }
   .titlebar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
   .title { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; opacity: .75; }
-  .clear { border: none; border-radius: 999px; padding: 8px 16px; font-size: 15px; font-weight: 800;
+  .clear { border: none; border-radius: 999px; padding: 8px 16px; font-size: 15px; font-weight: 700;
     background: var(--accent); color: #2a1e00; }
   .res { display: flex; gap: 8px; }
   .box { flex: 1; background: rgba(255,255,255,.08); border-radius: 12px; padding: 8px 10px; min-width: 0; }
   .box .k { font-size: 12px; opacity: .8; }
-  .box .v { font-size: 32px; font-weight: 800; line-height: 1.1; margin: 2px 0; color: #ffd36b; }
+  .box .v { font-size: 30px; font-weight: 600; line-height: 1.1; margin: 2px 0; color: #ffd36b; letter-spacing: -.01em; }
   .box .v.up { color: #ff9c90; }
   .box .s { font-size: 13px; opacity: .9; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .trail { font-size: 13px; margin-top: 8px; opacity: .9; line-height: 1.4; }
@@ -50,7 +52,7 @@
   .in .pre, .in .suf { position: absolute; top: 50%; transform: translateY(-50%);
     font-size: 17px; color: var(--muted); pointer-events: none; }
   .in .pre { left: 10px; } .in .suf { right: 10px; }
-  input { width: 100%; font-size: 20px; font-weight: 600; padding: 10px 10px 10px 28px;
+  input { width: 100%; font-size: 20px; font-weight: 500; padding: 10px 10px 10px 28px;
     border: 2px solid var(--line); border-radius: 10px; background: #fbfaf7; color: var(--ink);
     outline: none; -webkit-appearance: none; }
   input.np { padding-left: 10px; text-align: center; }
@@ -62,7 +64,7 @@
   .chip { border: none; border-radius: 999px; padding: 7px 12px; font-size: 14px; font-weight: 700;
     background: #e9eeed; color: var(--brand); }
   .chip.on { background: var(--brand); color: #fff; }
-  .plus { font-size: 20px; font-weight: 800; color: var(--muted); padding-bottom: 10px; }
+  .plus { font-size: 20px; font-weight: 700; color: var(--muted); padding-bottom: 10px; }
   .dealrow .in { flex: 1; }
 
   .lessgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
@@ -73,7 +75,7 @@
 
   /* ---------- tabs ---------- */
   .tabs { display: flex; background: rgba(255,255,255,.12); border-radius: 999px; padding: 3px; }
-  .tab { border: none; background: none; color: #fff; opacity: .75; font-size: 14px; font-weight: 800;
+  .tab { border: none; background: none; color: #fff; opacity: .75; font-size: 14px; font-weight: 700;
     padding: 7px 14px; border-radius: 999px; }
   .tab.on { background: #fff; color: var(--brand); opacity: 1; }
   section[hidden] { display: none; }
@@ -83,17 +85,17 @@
   .ratebar > div { flex: 1; }
   .seg { display: flex; background: #e9eeed; border-radius: 10px; padding: 3px; }
   .seg button { flex: 1; border: none; background: none; border-radius: 8px; padding: 8px 0;
-    font-size: 15px; font-weight: 800; color: var(--muted); }
+    font-size: 15px; font-weight: 700; color: var(--muted); }
   .seg button.on { background: var(--brand); color: #fff; }
   .rc { padding: 0; overflow: hidden; }
   .rchead { display: flex; align-items: center; gap: 8px; padding: 10px 12px; background: #f7f5f0;
     border-bottom: 1px solid var(--line); }
-  .rchead .num { font-size: 12px; font-weight: 800; color: var(--muted); white-space: nowrap; }
+  .rchead .num { font-size: 12px; font-weight: 700; color: var(--muted); white-space: nowrap; }
   .rchead input { font-size: 17px; padding: 8px 10px; }
   .xbtn { border: none; background: none; color: var(--muted); font-size: 20px; font-weight: 700; padding: 4px 6px; }
   .items { padding: 4px 12px 0; }
   .ihead, .item { display: grid; grid-template-columns: 1fr 78px 58px; gap: 6px; align-items: center; }
-  .ihead { font-size: 11px; font-weight: 800; color: var(--muted); text-transform: uppercase;
+  .ihead { font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase;
     letter-spacing: .04em; padding: 6px 0 2px; }
   .item { padding: 6px 0; border-bottom: 1px dashed var(--line); }
   .item input { font-size: 18px; padding: 8px 8px 8px 24px; }
@@ -101,7 +103,7 @@
   .item input.ds { padding: 8px 18px 8px 6px; text-align: center; font-size: 16px; }
   .item .in .suf { right: 6px; font-size: 13px; }
   .ve { display: flex; border-radius: 8px; overflow: hidden; border: 2px solid var(--line); }
-  .ve button { flex: 1; border: none; padding: 9px 0; font-size: 15px; font-weight: 800;
+  .ve button { flex: 1; border: none; padding: 9px 0; font-size: 15px; font-weight: 700;
     background: #fbfaf7; color: #b5b1a8; }
   .ve button.on.V { background: var(--good); color: #fff; }
   .ve button.on.E { background: #c55a11; color: #fff; }
@@ -109,14 +111,14 @@
   .inet:empty { display: none; }
   .inet b { color: var(--ink); }
   .rcfoot { display: flex; justify-content: space-between; align-items: center; padding: 10px 12px; }
-  .rcfoot .lab { font-size: 12px; font-weight: 800; color: var(--muted); text-transform: uppercase; }
-  .rcfoot .amt { font-size: 20px; font-weight: 800; color: var(--brand); }
+  .rcfoot .lab { font-size: 12px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+  .rcfoot .amt { font-size: 20px; font-weight: 700; color: var(--brand); }
   .addrc { width: 100%; border: 2px dashed var(--line); background: none; border-radius: 14px;
-    padding: 14px; font-size: 16px; font-weight: 800; color: var(--brand); margin-bottom: 10px; }
+    padding: 14px; font-size: 16px; font-weight: 700; color: var(--brand); margin-bottom: 10px; }
   .sumrow { display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px solid #eee; font-size: 15px; }
   .sumrow span:last-child { font-weight: 700; }
   .sumrow.tot { border-bottom: none; border-top: 2px solid var(--ink); margin-top: 4px; padding-top: 9px;
-    font-size: 17px; font-weight: 800; }
+    font-size: 17px; font-weight: 700; }
   .sumrow.sm { font-size: 13px; color: var(--muted); border-bottom: none; padding: 3px 0; }
   .words { font-size: 13px; font-style: italic; color: var(--ink); margin-top: 8px; background: #f7f5f0;
     border-radius: 8px; padding: 8px 10px; }
@@ -124,7 +126,7 @@
   .pdgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
   .pdgrid input { font-size: 16px; padding: 9px 10px; text-align: left; }
   .printbtn { width: 100%; margin-top: 10px; border: none; border-radius: 10px; padding: 13px; font-size: 16px;
-    font-weight: 800; background: var(--brand); color: #fff; }
+    font-weight: 700; background: var(--brand); color: #fff; }
 
   .kbd { display: none; font-size: 11px; font-weight: 700; color: var(--muted); border: 1px solid var(--line);
     border-radius: 5px; padding: 1px 6px; margin-left: 6px; vertical-align: middle; }
@@ -175,15 +177,27 @@
   #voucher .fields b { border-bottom: 1px solid #999; display: inline-block; min-width: 200px; padding-bottom: 1px; }
   #voucher .amtbox { border: 2px solid #000; padding: 8px 14px; text-align: right; min-width: 190px; }
   #voucher .amtbox .k { font-size: 8.5pt; color: #555; letter-spacing: .06em; }
-  #voucher .amtbox .v { font-size: 17pt; font-weight: 800; }
+  #voucher .amtbox .v { font-size: 17pt; font-weight: 700; font-variant-numeric: tabular-nums; }
   #voucher .wordsp { border: 1px solid #bbb; background: #f4f4f4; padding: 6px 10px; font-style: italic; font-weight: 700;
     margin-bottom: 12px; font-size: 10.5pt; box-sizing: border-box; width: 100%; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   #voucher table { width: 100%; table-layout: auto; border-collapse: collapse; font-size: 10pt; }
   #voucher th { font-size: 8pt; text-transform: uppercase; letter-spacing: .04em; color: #333; text-align: right;
     border-top: 1.5px solid #000; border-bottom: 1.5px solid #000; padding: 6px 5px; }
-  #voucher th:nth-child(-n+2), #voucher td:nth-child(-n+2) { text-align: left; }
+  #voucher th:first-child, #voucher td:first-child { text-align: left; }
   #voucher td { text-align: right; padding: 5px; border-bottom: 1px solid #ddd; }
-  #voucher tr.gt td { font-weight: 800; border-top: 1.5px solid #000; border-bottom: 3px double #000; }
+  #voucher tr.gt td { font-weight: 700; border-top: 1.5px solid #000; border-bottom: 3px double #000; }
+  #voucher td.c, #voucher th.c { text-align: center; }
+  #voucher tbody.rcpt { page-break-inside: avoid; break-inside: avoid; }
+  #voucher tr.rh td { text-align: left; font-weight: 700; background: #efefef; border-bottom: 1px solid #bbb; padding-top: 7px;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  #voucher td.ind { padding-left: 18px; color: #333; }
+  #voucher tr.st td { font-weight: 700; border-top: 1px solid #000; border-bottom: 1.5px solid #000; }
+  #voucher thead { display: table-header-group; }
+  #voucher .recap { margin: 12px 0 0 auto; width: 300px; font-size: 10pt; page-break-inside: avoid; }
+  #voucher .recap div { display: flex; justify-content: space-between; padding: 2px 0; }
+  #voucher .recap span { color: #444; }
+  #voucher .recap .pay { border-top: 1.5px solid #000; margin-top: 4px; padding-top: 5px; font-size: 11.5pt; }
+  #voucher .sigs { page-break-inside: avoid; }
   #voucher .note { font-size: 8.5pt; color: #555; margin-top: 8px; }
   #voucher .sigs { display: flex; gap: 28px; margin-top: 46px; }
   #voucher .sigs div { flex: 1; text-align: center; font-size: 9pt; color: #555; }
@@ -334,6 +348,12 @@
   const fmt2 = n => n.toLocaleString('en-PH', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   const peso = n => '₱' + fmt2(n);
   const pct = n => fmt2(Math.round(n * 100) / 100) + '%';
+  // show typed amounts with commas when you leave the box (8564 -> 8,564.00)
+  const commaFmt = v => {
+    const raw = String(v).trim(); if (raw === '' || /[+]/.test(raw)) return raw;
+    const n = Number(raw.replace(/[,\s₱]/g, ''));
+    return isFinite(n) && raw.replace(/[,\s₱]/g, '') !== '' ? fmt2(n) : raw;
+  };
   const pctS = n => (Math.round(n * 100) / 100).toLocaleString('en-PH', { maximumFractionDigits: 2 }) + '%';
 
   function addLess() {
@@ -420,6 +440,7 @@
   }
 
   [listEl, offerEl, buyEl, freeEl].forEach(el => el.addEventListener('input', calc));
+  [listEl, offerEl].forEach(el => el.addEventListener('blur', () => { el.value = commaFmt(el.value); }));
   document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => {
     buyEl.value = c.dataset.b; freeEl.value = c.dataset.f; calc();
   }));
@@ -452,7 +473,7 @@
   // ================= VAT / supplier payment =================
   (function () {
     const KEY = 'vatCalc1';
-    const r2 = n => Math.round((n + Number.EPSILON) * 100) / 100;
+    const r2 = n => { const x = Math.abs(n), r = Math.round(Number(x.toPrecision(12) + 'e2')) / 100; return n < 0 ? -r : r; };   // rounds halves up, like Excel ROUND
     const box = $('receipts');
     const today = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
     let st = { vr: 0.01, er: 0.01, rc: [], sup: '', chq: '', date: today(), prep: '' };   // rc: [{no, items:[{a:'', t:'V', d:''}]}]
@@ -509,7 +530,7 @@
         <div class="in"><input class="ds" type="text" inputmode="decimal" enterkeyhint="next" autocomplete="off" placeholder="–"><span class="suf">%</span></div>
         <div class="inet"></div>`;
       const ia = row.querySelector('.ia'), ds = row.querySelector('.ds');
-      ia.value = it.a; ds.value = it.d;
+      ia.value = it.a = commaFmt(it.a); ds.value = it.d;
       const idx = () => rc.items.indexOf(it);
       const paintVE = () => row.querySelectorAll('.ve button').forEach(b => b.classList.toggle('on', b.classList.contains(it.t)));
       paintVE();
@@ -527,6 +548,7 @@
         update();
       };
       ia.addEventListener('input', onEdit); ds.addEventListener('input', onEdit);
+      ia.addEventListener('blur', () => { const f = commaFmt(ia.value); if (f !== ia.value) { ia.value = it.a = f; save(); } });
       // remove a line whose amount was erased (except the blank line at the end)
       ia.addEventListener('blur', () => setTimeout(() => {
         const i = idx();
@@ -622,11 +644,22 @@
         </div>
         <div class="wordsp">${n && G.net > 0 ? words(G.net) : '&nbsp;'}</div>
         <table>
-          <thead><tr><th>#</th><th>Receipt No.</th><th>VATable</th><th>VAT-Exempt</th><th>Receipt Amt.</th><th>Addtl. Disc.</th><th>Tax Deduction</th><th>Amount to Pay</th></tr></thead>
-          <tbody>${sum.map((s, i) => `<tr><td>${i + 1}</td><td>${esc(s[0])}</td><td>${z(s[2].v)}</td><td>${z(s[2].e)}</td><td>${fmt2(s[2].a)}</td><td>${z(s[2].disc)}</td><td>${z(s[2].tax)}</td><td><b>${fmt2(s[1])}</b></td></tr>`).join('')}
-            <tr class="gt"><td></td><td>GRAND TOTAL</td><td>${z(T.v)}</td><td>${z(T.e)}</td><td>${fmt2(G.a)}</td><td>${z(G.disc)}</td><td>${z(G.tax)}</td><td>${fmt2(G.net)}</td></tr>
-          </tbody>
+          <thead><tr><th>Receipt / Item</th><th class="c">Type</th><th>Item Amount</th><th class="c">Disc. %</th><th>Addtl. Disc.</th><th>Tax Deduction</th><th>Amount to Pay</th></tr></thead>
+          ${sum.map((s, i) => `<tbody class="rcpt">
+            <tr class="rh"><td colspan="7">${i + 1}. &nbsp;Receipt No. ${esc(s[0])}</td></tr>
+            ${s[2].items.map((x, j) => `<tr><td class="ind">Item ${j + 1}</td><td class="c">${x.t === 'V' ? 'VATable' : 'Exempt'}</td><td>${fmt2(x.a)}</td><td class="c">${x.d ? pctTxt(x.d / 100) : '-'}</td><td>${z(x.disc)}</td><td>${fmt2(x.tax)}</td><td>${fmt2(x.net)}</td></tr>`).join('')}
+            <tr class="st"><td class="ind">Subtotal &middot; ${esc(s[0])}</td><td></td><td>${fmt2(s[2].a)}</td><td></td><td>${z(s[2].disc)}</td><td>${fmt2(s[2].tax)}</td><td>${fmt2(s[1])}</td></tr>
+          </tbody>`).join('')}
+          <tbody><tr class="gt"><td>GRAND TOTAL &middot; ${n} receipt${n === 1 ? '' : 's'}</td><td></td><td>${fmt2(G.a)}</td><td></td><td>${z(G.disc)}</td><td>${fmt2(G.tax)}</td><td>${fmt2(G.net)}</td></tr></tbody>
         </table>
+        <div class="recap">
+          <div><span>Total VATable</span><b>${fmt2(T.v)}</b></div>
+          <div><span>Total VAT-Exempt</span><b>${fmt2(T.e)}</b></div>
+          <div><span>Total receipts</span><b>${fmt2(G.a)}</b></div>
+          <div><span>Less addtl. discount</span><b>${fmt2(G.disc)}</b></div>
+          <div><span>Less tax deduction</span><b>${fmt2(G.tax)}</b></div>
+          <div class="pay"><span>Cheque amount</span><b>${peso(G.net)}</b></div>
+        </div>
         <div class="note">Addtl. discount is taken off first. Tax deduction = VATable &divide; 1.12 &times; rate, VAT-exempt &times; rate.</div>
         <div class="sigs"><div><b>${esc(st.prep)}</b>Prepared by</div><div><b></b>Checked by</div><div><b></b>Approved by</div><div><b></b>Received by</div></div>`;
     }
@@ -638,13 +671,14 @@
       const cards = box.querySelectorAll('.card.rc');
       st.rc.forEach((rc, ri) => {
         const card = cards[ri]; if (!card) return;
-        const rows = card.querySelectorAll('.item'); let R = { a: 0, disc: 0, tax: 0, net: 0, v: 0, e: 0 }, cnt = 0;
+        const rows = card.querySelectorAll('.item'); let R = { a: 0, disc: 0, tax: 0, net: 0, v: 0, e: 0, items: [] }, cnt = 0;
         rc.items.forEach((it, ii) => {
           const x = itemCalc(it), out = rows[ii] && rows[ii].querySelector('.inet');
           if (!out) return;
           if (!x) { out.innerHTML = ''; return; }
           if (x.err) { errs.add(x.err); out.textContent = '⚠ ' + x.err; return; }
           cnt++; ['a', 'disc', 'tax', 'net'].forEach(k => R[k] = r2(R[k] + x[k])); if (it.t === 'V') R.v = r2(R.v + x.a); else R.e = r2(R.e + x.a);
+          R.items.push(Object.assign({ t: it.t, d: parse(it.d) || 0 }, x));
           out.innerHTML = (x.disc ? 'less disc ' + fmt2(x.disc) + ' · ' : '') + 'tax ' + fmt2(x.tax) + ' · net <b>' + fmt2(x.net) + '</b>';
         });
         card.querySelector('.rcfoot .amt').textContent = cnt ? peso(R.net) : '–';
